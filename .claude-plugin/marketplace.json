@@ -1,0 +1,15 @@
+{
+  "name": "carryon",
+  "description": "Interrupted? Carry on where you left off.",
+  "owner": {
+    "name": "SarbandAkray",
+    "url": "https://github.com/SarbandAkray"
+  },
+  "plugins": [
+    {
+      "name": "carryon",
+      "source": "./",
+      "description": "Checkpoint and resume skills for AI coding agents. Includes /carryon-start and /carryon-resume."
+    }
+  ]
+}
